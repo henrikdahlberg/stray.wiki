@@ -45,6 +45,8 @@ This wiki page is a work in progress.
 
 # Coding standards
 
+# Documentation
+
 # Continuous integration (CI)
 
 # License
